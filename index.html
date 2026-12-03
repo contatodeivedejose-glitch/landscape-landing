@@ -250,7 +250,7 @@
         </a>
         <a class="btn btn-ghost" href="#plantas">Ver plantas</a>
       </div>
-      <p class="hero-addr">Av. Pereira Barreto, 1981 · Jardim Paraíso, ao lado do Jardim Stella · Previsão de entrega: 2029*</p>
+      <p class="hero-addr">Av. Pereira Barreto, 1981 · Jardim Paraíso, ao lado do Jardim Stella · Previsão de entrega: julho de 2029*</p>
     </div>
 
     <div class="card" id="contato">
@@ -402,29 +402,29 @@
       <div>
         <div class="split"><div class="a">30% obra</div><div class="b">70% financiamento</div></div>
         <ul class="steps">
-          <li><b>1</b><div><strong>Ato</strong><span>Para garantir a unidade.</span></div><em>10% a 12%</em></li>
-                    <li><b>2</b><div><strong>36 mensais</strong><span>Diluídas durante a obra.</span></div><em>8% a 10%</em></li>
-          <li><b>3</b><div><strong>3 anuais</strong><span>Um reforço por ano de obra.</span></div><em>5%</em></li>
-          <li><b>4</b><div><strong>Parcela única</strong><span>Perto da entrega das chaves.</span></div><em>5%</em></li>
-          <li><b>5</b><div><strong>Financiamento</strong><span>Com o banco que você escolher.</span></div><em>70%</em></li>
+          <li><b>1</b><div><strong>Ato</strong><span>Para garantir a unidade. Ex.: R$ 60 mil.</span></div><em>~10%</em></li>
+          <li><b>2</b><div><strong>34 mensais</strong><span>Até a entrega. Ex.: R$ 2 mil.</span></div><em>~11%</em></li>
+          <li><b>3</b><div><strong>2 anuais</strong><span>Reforços durante a obra. Ex.: R$ 15 mil.</span></div><em>~5%</em></li>
+          <li><b>4</b><div><strong>Parcela única</strong><span>Perto da entrega. Ex.: R$ 28 mil.</span></div><em>~4,5%</em></li>
+          <li><b>5</b><div><strong>Financiamento</strong><span>Com o banco que você escolher. Ex.: R$ 434 mil.</span></div><em>70%</em></li>
         </ul>
       </div>
       <div class="sim">
         <h3>Simulação rápida</h3>
-        <p class="sub">Unidades a partir de R$ 619 mil. Altere o valor e veja como fica.</p>
+        <p class="sub">Exemplo com a planta de 60 m² (R$ 620 mil). Altere o valor e veja como fica.</p>
         <form onsubmit="return false">
           <label for="valor">Valor do imóvel (R$)</label>
-          <input id="valor" type="text" inputmode="numeric" value="619.000">
+          <input id="valor" type="text" inputmode="numeric" value="620.000">
         </form>
         <div class="sim-out">
-          <div><span>Ato (10%)</span><strong id="sAto">–</strong></div>
-          <div><span>36 mensais de</span><strong id="sMes">–</strong></div>
-          <div><span>3 anuais de</span><strong id="sAn">–</strong></div>
+          <div><span>Ato (~10%)</span><strong id="sAto">–</strong></div>
+          <div><span>34 mensais de</span><strong id="sMes">–</strong></div>
+          <div><span>2 anuais de</span><strong id="sAn">–</strong></div>
           <div><span>Parcela única</span><strong id="sUn">–</strong></div>
           <div><span>Financiamento (70%)</span><strong id="sFin">–</strong></div>
         </div>
         <a class="btn btn-primary" style="width:100%;margin-top:22px;background:var(--gold);color:var(--ink)" href="#" data-wa="Olá José! Fiz a simulação rápida do Landscape e quero a simulação completa." data-event="whatsapp_simulacao">Quero a simulação completa</a>
-        <p class="note">Conta ilustrativa, com ato de 10%. A distribuição final segue a tabela vigente da construtora. Durante a obra, as parcelas são corrigidas pelo INCC. Valores e condições sujeitos à tabela vigente e à aprovação de crédito.</p>
+        <p class="note">Conta ilustrativa, na mesma proporção do fluxo de exemplo da planta de 60 m² (R$ 620 mil). A distribuição final segue a tabela vigente da construtora. Durante a obra, as parcelas são corrigidas pelo INCC. Valores e condições sujeitos à tabela vigente e à aprovação de crédito.</p>
       </div>
     </div>
   </div>
@@ -491,11 +491,11 @@
     <h2>Antes de você perguntar.</h2>
     <details>
       <summary>Quando o Landscape fica pronto?</summary>
-      <p>A previsão de entrega é em 2029. Confirmo o prazo oficial e o andamento da obra com a Paddan quando te enviar a tabela.</p>
+      <p>A previsão de entrega é julho de 2029. Confirmo o prazo oficial e o andamento da obra com a Paddan quando te enviar a tabela.</p>
     </details>
     <details>
       <summary>Preciso ter a entrada toda à vista?</summary>
-      <p>Não. Você dá um ato de 10% a 12% para garantir a unidade, e o restante dos 30% é dividido em 36 mensais, 3 anuais e uma parcela única perto das chaves.</p>
+      <p>Não. Você dá um ato de cerca de 10% para garantir a unidade, e o restante dos 30% é dividido em 34 mensais, 2 anuais e uma parcela única perto da entrega.</p>
     </details>
     <details>
       <summary>Como funciona a correção das parcelas?</summary>
@@ -604,10 +604,10 @@
   function sim(){
     var v = parseInt(valor.value.replace(/\D/g,""), 10) || 0;
     valor.value = v ? v.toLocaleString("pt-BR") : "";
-    document.getElementById("sAto").textContent = brl.format(v * 0.10);
-    document.getElementById("sMes").textContent = brl.format(v * 0.10 / 36);
-    document.getElementById("sAn").textContent = brl.format(v * 0.05 / 3);
-    document.getElementById("sUn").textContent = brl.format(v * 0.05);
+    document.getElementById("sAto").textContent = brl.format(v * 0.30 * 60/186);
+    document.getElementById("sMes").textContent = brl.format(v * 0.30 * 68/186 / 34);
+    document.getElementById("sAn").textContent = brl.format(v * 0.30 * 30/186 / 2);
+    document.getElementById("sUn").textContent = brl.format(v * 0.30 * 28/186);
     document.getElementById("sFin").textContent = brl.format(v * 0.70);
   }
   valor.addEventListener("input", sim); sim();
